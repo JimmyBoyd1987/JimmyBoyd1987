@@ -1,16 +1,13 @@
-## Hi there 👋
+# Good evening, I'm JimmyBoyd1987 🎲
 
-<!--
-**JimmyBoyd1987/JimmyBoyd1987** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught developer · Mandarin & Serbian
 
-Here are some ideas to get you started:
+**Any fun fact?**
+I have a folder called misc that I never open.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a self-taught developer. Curious developer, occasional writer. Based in Turin Italy.
+
+---
+
+_Talk is cheap. Show me the code. — Linus Torvalds_
